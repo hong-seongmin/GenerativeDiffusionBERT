@@ -93,6 +93,12 @@ tokenizer = AutoTokenizer.from_pretrained("solonsophy/kf-deberta-gen")
 
 ---
 
+## 🙏 Acknowledgments
+
+본 모델은 [DDOK.AI](https://huggingface.co/DDOKAI)로부터 제공받은 컴퓨팅 리소스를 활용하여 학습되었습니다.
+
+---
+
 ## 📜 라이선스
 
 이 프로젝트는 **Apache-2.0 라이선스**로 배포됩니다.
